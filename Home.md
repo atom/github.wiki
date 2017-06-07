@@ -4,4 +4,4 @@
 
 # Monthly Planning
 
-* [[June 2017|planning-june-2017]]
+* [[June 2017|June-2017-Planning]]
