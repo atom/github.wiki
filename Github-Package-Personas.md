@@ -1,4 +1,4 @@
-
+A persona is a fictional character created to represent a user type that might use the package. We're experimenting with using them to help explore and prioritize features.
 
 ## Debbie the CS Student
 - Debbie constantly has to create new projects for her homework assignments
