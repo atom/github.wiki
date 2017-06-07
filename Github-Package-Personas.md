@@ -1,4 +1,4 @@
-# GitHub Atom Package Personas
+
 
 ## Debbie the CS Student
 - Debbie constantly has to create new projects for her homework assignments
