@@ -6,7 +6,7 @@
 * GPG/credential helper work that @smashwilson shipped was solid
 * Feeling good about shipping to stable
 
-# What's Next
+# This Month
 
 * Ensure room to triage and fix issues that may arise after shipping to stable
 * File change notification service
