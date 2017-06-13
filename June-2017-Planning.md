@@ -9,13 +9,13 @@
 # This Month
 
 * Ensure room to triage and fix issues that may arise after shipping to stable
-* File change notification service
-* GitHub integration
+* File change notification service @smashwilson
+* GitHub integration @BinaryMuse
   * Create new PR
   * Fill out existing functionality (timeline item types, new fields, etc.)
   * Add mechanism for manual/auto refreshing
   * Continue to investigate possibility of real-time updates
-* Git integration
+* Git integration @kuychaco
   * Add "last commit(s)" view under commit box
   * Investigate removing amend checkbox in favor of more robust HEAD management
 
