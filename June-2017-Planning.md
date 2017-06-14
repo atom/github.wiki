@@ -10,7 +10,7 @@
 
 * Ensure room to triage and fix issues that may arise after shipping to stable
 * File change notification service @smashwilson
-* GitHub integration @BinaryMuse
+* GitHub integration @BinaryMuse @kuychaco
   * Create new PR
   * Fill out existing functionality (timeline item types, new fields, etc.)
   * Add mechanism for manual/auto refreshing
